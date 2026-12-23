@@ -36,7 +36,7 @@ Analyzes the relationship between commute distance and bike purchases.
 - Education
 
 ## Dashboard Preview
-![Bike Sales Dashboard](dashboard_screenshot.png)
+![Bike Sales Dashboard](dashboard_screenshot1.png)
 
 
 
